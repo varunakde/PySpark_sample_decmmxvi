@@ -1,0 +1,5 @@
+pyspark==3.5.1
+apache-airflow==2.9.2
+apache-airflow-providers-amazon==8.24.0
+apache-airflow-providers-apache-spark==4.8.0
+PyYAML==6.0.1
