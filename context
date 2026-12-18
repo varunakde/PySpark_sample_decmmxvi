@@ -1,0 +1,18 @@
+s3-to-warehouse-pipeline/
+├── README.md
+├── requirements.txt
+├── .gitignore
+├── data/
+│   ├── sample/
+│   │   ├── customers.csv              # 10 sample records (CSV)
+│   │   ├── events.json                # 10 sample records (JSON Lines)
+│   │   └── generate_iceberg_sample.py # Script to create 10-row Iceberg Parquet table
+├── src/
+│   ├── config/
+│   │   └── pipeline_config.yaml       # S3 paths, Iceberg catalog & table configs
+│   ├── jobs/
+│   │   └── ingest_raw_sources.py      # PySpark job to read S3 & write to Raw tables
+│   └── sql/
+│       └── create_raw_tables.sql      # DDL for target raw tables
+└── dags/
+    └── daily_s3_raw_ingestion_dag.py  # Airflow daily orchestration DAG
