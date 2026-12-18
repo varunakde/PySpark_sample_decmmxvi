@@ -1,0 +1,9 @@
+s3_sources:
+  customers_csv: "s3a://my-data-lake-bucket/landing/customers/dt={{ ds }}/customers.csv"
+  events_json: "s3a://my-data-lake-bucket/landing/events/dt={{ ds }}/events.json"
+  orders_iceberg_table: "source_cat.sales.orders"
+
+target_raw_tables:
+  customers: "raw_db.raw_customers"
+  events: "raw_db.raw_events"
+  orders: "raw_db.raw_orders"
